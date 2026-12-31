@@ -1,0 +1,25 @@
+{
+  "skill": "casual-daily-video",
+  "test_cases": [
+    {
+      "input": "小姐姐跳舞",
+      "should_trigger": true
+    },
+    {
+      "input": "整一条随手拍日常视频",
+      "should_trigger": true
+    },
+    {
+      "input": "男友视角拍她在车里",
+      "should_trigger": true
+    },
+    {
+      "input": "做个口播视频讲这个插件",
+      "should_trigger": false
+    },
+    {
+      "input": "照着这个参考视频复刻",
+      "should_trigger": false
+    }
+  ]
+}

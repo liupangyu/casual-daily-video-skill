@@ -18,3 +18,12 @@
 - SKILL.md：工作流步骤明确要求写密动作时间轴。
 - assemble_prompt.py：默认 timeline 改为多段不同动作提示。
 - dance-moves.md：新增「生成质量强制规则」，禁止单一动作循环。
+
+## 2026-12-31 (add camera moves)
+- 新增 `references/camera-moves.md`：固定机位、轻微手持、慢推、慢拉、侧向跟移、半环绕小弧线、低角度上升。
+- 配风格建议表，一条视频只选一种主运镜。
+- SKILL.md 资源表已加入该文件。
+
+## 2026-12-31 (auto camera matching)
+- SKILL.md 工作流第2步改为自动根据风格从 camera-moves.md 搭配表选择主运镜。
+- core-rules.md 增加运镜自动搭配要求。

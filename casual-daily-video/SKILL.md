@@ -18,7 +18,10 @@ lifecycle: active
 ## 核心工作流（必须按顺序）
 
 1. **拆输入**：提取已有信息（人物/服装/场景/动作/风格词/画幅时长/参考图/台词）。原样保留，不改保守、不美化。
-2. **选掌镜人与风格**：按场景选自拍 / 画外熟人拍 / 固定机位 / 朋友跟拍。跳舞优先套风格库对应条（见 `references/style-library.md`）。
+2. **选掌镜人、风格与运镜**：
+   - 按场景选自拍 / 画外熟人拍 / 固定机位 / 朋友跟拍。
+   - 跳舞优先套风格库对应条（见 `references/style-library.md`）。
+   - **自动搭配运镜**：根据已选风格，从 `references/camera-moves.md` 的搭配表中选一种主运镜（一条视频只选一种），写进提示词的镜头段。默认优先：客厅暖光→轻微手持或固定；女团卡点/夜景硬切→固定机位；慢摇→慢推或轻微手持；高跟鞋/猫步→侧向跟移；古风→慢推或小弧线。
 3. **补全全要素**：
    - 时空（月份+时间+具体场所+使用痕迹）
    - 人物（默认长相段或参考图锁定句，见 `references/core-rules.md`）
@@ -47,6 +50,7 @@ lifecycle: active
 | `references/backgrounds.md` | 室内/户外背景库（空间+物件+光线+活动+音） | 补场景时 |
 | `references/action-expression.md` | 动作时间轴写法、表情活人感、微动作链、声音时机 | 写动作与表情时 |
 | `references/dance-moves.md` | 抖音/TikTok/女团擦边级动作库：顶胯、摆胯、手势舞、body wave、8拍编排示例、发力要点 | 写舞蹈动作细节时 |
+| `references/camera-moves.md` | 适合日常跳舞的运镜库（固定、轻微手持、慢推拉、侧跟、小弧线等） | 写镜头/掌镜时 |
 | `scripts/assemble_prompt.py` | 根据结构化参数组装正向提示词。支持 mode="casual"（默认，禁BGM）或 mode="dance"（允许BGM，传 bgm 参数） | 补全完成后调用保证一致性 |
 
 详细背景与例子见各 reference 文件。补全时优先查表，不凭记忆。

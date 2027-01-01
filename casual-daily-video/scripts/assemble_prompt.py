@@ -48,7 +48,7 @@ def assemble(params: Dict[str, Any]) -> Dict[str, str]:
     skin_detail = params.get("skin_detail", "真实未修图皮肤质感、可见毛孔、发丝自然")
     flaws = params.get("flaws", "构图比人物动作慢半拍才跟上；前倾时自动对焦短暂拉风箱一次再合焦")
     sounds = params.get("sounds", "冰箱低鸣、窗外偶尔车声、衣料摩擦轻响")
-    timeline = params.get("timeline", "0-3秒：日常状态中。3-7秒：事件/反应。7-10秒：余势中自然中断。")
+    timeline = params.get("timeline", "0-3秒：起势（具体动作）。3-7秒：发展（不同动作）。7-10秒：收尾（再换一个动作，余势自然停止）。跳舞请求请替换为从动作库抽取的多段具体动作。")
     extra = params.get("extra", "")
     bgm = params.get("bgm", "")  # 跳舞时可选：如「快节奏流行电子120-140BPM，无前奏直接进副歌」
 

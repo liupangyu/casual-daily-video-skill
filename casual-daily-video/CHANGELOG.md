@@ -27,3 +27,7 @@
 ## 2026-12-31 (auto camera matching)
 - SKILL.md 工作流第2步改为自动根据风格从 camera-moves.md 搭配表选择主运镜。
 - core-rules.md 增加运镜自动搭配要求。
+
+## 2027-01-01 (dialogue auto-complete + pinyin)
+- action-expression.md：新增「台词自动补全 + 拼音标注」规则。用户给意思时自动补全短句，中文后标整句拼音。
+- SKILL.md：工作流第1步增加台词补全与拼音要求。

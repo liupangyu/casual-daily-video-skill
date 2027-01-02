@@ -99,3 +99,40 @@ connections: [style-library, backgrounds, action-expression]
 用户：「女生在车里等男朋友」
 
 补全后正向提示词见原技能例子（车内、男友视角、0-3/3-7/7-10三段）。负面词整段带上。
+
+## 降AI味规则（所有生成默认启用）
+
+### 提示词必加（真实感）
+- 皮肤：保留毛孔与自然纹理，轻微瑕疵（鼻翼微红、细微不均），拒绝过度磨皮、塑料感、陶瓷肌。
+- 光影：自然窗光或室内顶灯，有方向感和阴影，拒绝均匀无源柔光。
+- 镜头：手机手持微晃 / 轻微呼吸感，35mm感，浅景深；拒绝死板三脚架完美稳定。
+- 质感：轻微胶片颗粒或手机传感器噪点，自然色彩，拒绝过锐、过饱和、CGI感。
+- 动作：身体有重量感，脚步落地有轻重，发丝与裙摆随动作自然滞后与晃动。
+
+### 负面提示词（固定追加）
+smooth skin, plastic skin, porcelain skin, over-smoothed, 3D render, CGI, video game, artificial lighting, perfect symmetry, over-sharpened, floating motion, stiff movement, morphing, flicker
+
+### 后期建议（生成后可选）
+- 剪映/CapCut：加轻微颗粒（强度低）、去锐化一点、暖色调微调。
+- FFmpeg示例：`noise=alls=10:allf=t` 加动态噪点 + 轻微eq调色。
+- 优先取前几秒最稳的片段，避免长镜头累积变形。
+
+
+## 降AI味强化（针对卧室慢摇/羽毛/发丝）
+
+### 皮肤与质感（强制）
+- 皮肤：可见不均匀毛孔、鼻翼微红、轻微油光或暗沉，禁止均匀磨皮。
+- 发丝：甩发时有凌乱滞后，部分发丝粘贴或飞散不对称。
+- 羽毛/织物：飘动有明显延迟和局部塌陷，禁止完美同步。
+
+### 动作物理
+- 顶胯/扭腰时身体有轻微滞后和重量下沉。
+- 手臂带动羽毛时，羽毛末端晚0.2-0.3秒跟随。
+- 脚步落地有轻压感，禁止悬浮。
+
+### 光影
+- 台灯暖光 + 一侧更亮，另一侧有自然阴影过渡，禁止全画面均匀柔光。
+
+### 负面追加
+unnatural smooth skin, perfectly even skin, ideal hair motion, synchronized fabric, floating limbs, soft even lighting, over-clean edges
+
